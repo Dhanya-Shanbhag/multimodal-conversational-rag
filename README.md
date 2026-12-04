@@ -1,15 +1,3 @@
----
-title: Shareholder RAG
-emoji: 📄
-colorFrom: blue
-colorTo: gray
-sdk: gradio
-sdk_version: "6.32.0"
-app_file: app.py
-pinned: false
-license: mit
----
-
 # Multimodal Conversational RAG
 
 **Live demo:** [Open the Gradio app](https://dhanyashanbhag00-shareholder-rag.hf.space) *(best on desktop / laptop)*  
@@ -102,6 +90,7 @@ The ingest path is document-agnostic: additional shareholder-style PDFs can be d
 multimodal_rag/
 ├── data/                 # Input PDFs
 ├── configs/v1.yaml       # Model names, k values, thresholds
+├── configs/space_readme_frontmatter.md  # HF Space card YAML only (not shown on GitHub README)
 ├── src/
 │   ├── ingest/           # Page artifacts, OCR trigger, chunking
 │   ├── index/            # Embeddings + Chroma write/load
