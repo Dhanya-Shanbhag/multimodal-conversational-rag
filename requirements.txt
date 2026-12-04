@@ -1,0 +1,35 @@
+# Project venv (required going forward):
+#   python -m venv .venv
+#   .\.venv\Scripts\activate
+#   pip install -r requirements.txt
+#
+# Run scripts with:
+#   .\.venv\Scripts\python.exe scripts\<name>.py
+
+# PDF extract — pin 1.x (2.x pulls extra layout deps we don't need yet)
+pymupdf>=1.24.0,<2
+Pillow>=10.0.0
+
+# OCR — pinned to the stack validated on this Windows machine
+paddlepaddle==3.2.2
+paddleocr==3.4.1
+PyYAML==6.0.2
+
+# Embed / index / rerank (CrossEncoder from sentence-transformers)
+sentence-transformers>=3.0.0
+chromadb>=0.5.0
+torch
+tqdm
+# Models downloaded on first use:
+#   BAAI/bge-small-en-v1.5
+#   cross-encoder/ms-marco-MiniLM-L-6-v2
+
+# Interactive UI + OpenAI-compatible cloud LLM (Groq / HF Inference / etc.)
+# Does not change pinned PaddleOCR / Chroma versions above.
+gradio>=4.0.0
+openai>=1.40.0
+
+# Conversational RAG session persistence (DATABASE_URL → local or hosted Postgres)
+psycopg[binary]>=3.1.0
+pytest>=7.0.0
+

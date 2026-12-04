@@ -1,0 +1,12 @@
+{
+  "created_at_utc": "2026-11-03T10:34:29.913210+00:00",
+  "chunks_path": "C:\\Users\\Dell\\Documents\\multimodal_rag\\artifacts\\ingest\\chunks.jsonl",
+  "chroma_dir": "C:\\Users\\Dell\\Documents\\multimodal_rag\\artifacts\\chroma\\v1",
+  "collection_name": "multimodal_rag_v1",
+  "embed_model": "BAAI/bge-small-en-v1.5",
+  "n_chunks_indexed": 147,
+  "distance": "cosine",
+  "normalize_embeddings": true,
+  "frozen": true,
+  "note": "Do not rebuild casually during eval; version a new dir (v2) instead."
+}

@@ -1,0 +1,326 @@
+[
+  {
+    "query": "What was Duolingo daily active users in Q1 2026?",
+    "n_results": 5,
+    "hits": [
+      {
+        "chunk_id": "q1fy26_duolingo_3_31_26_shareholder_letter_vf__p0013__native__002",
+        "distance": 0.1946912407875061,
+        "text": "of virtual goods (\"IAPs\"). We believe bookings provide an indication of trends in our operating results, \nincluding cash flows, that are not necessarily reflected in our revenues because we recognize subscription revenues \nratably over the lifetime of a subscription, the majority of which are twelve months in duration.\nMonthly Active Users (MAUs). MAUs are defined as unique users who engage with our Duolingo App or the learning \nsection of our website each month. MAUs are reported for a measurement period by taking the average of the MAUs \nfor each calendar month in that measurement period. The measurement period for MAUs is the three months ended \nMarch\u00a031, 2026 and the same period in the prior year where applicable, and the analysis of results is based on those \nperiods. MAUs are a",
+        "metadata": {
+          "chunk_index": 2,
+          "pdf_stem": "Q1FY26 Duolingo 3-31-26 Shareholder Letter vF",
+          "page_id": "q1fy26_duolingo_3_31_26_shareholder_letter_vf__p0013",
+          "figure_id": "",
+          "schema_version": "chunk.v1",
+          "type": "native",
+          "pdf_name": "Q1FY26 Duolingo 3-31-26 Shareholder Letter vF.pdf",
+          "page": 13
+        }
+      },
+      {
+        "chunk_id": "q1fy26_duolingo_3_31_26_shareholder_letter_vf__p0003__native__000",
+        "distance": 0.21679192781448364,
+        "text": "Q1 Highlights\nUser Metrics\nQ1 2025\nQ1 2026\nDaily Active Users\n46.6M\n56.5M\n21% YoY\nPaid Subscribers\n10.3M\n12.5M\nat period end\n21% YoY\nFinancial Metrics\nQ1 2025\nQ1 2026\nRevenue\n$230.7M\n$292.0M\n27% YoY\nTotal Bookings\n$271.6M\n$308.5M\n14% YoY\nNet Income\n$35.1M\n$43.5M\n15.2% margin\n14.9% margin\nAdjusted EBITDA\n$62.8M\n$83.4M\n27.2% margin\n28.6% margin\nNet Cash Provided by Operating Activities\n$105.6M\n$150.8M\n45.8% margin\n51.6% margin\nFree Cash Flow\n$103.0M\n$147.8M\n44.6% margin\n50.6% margin\nDUOLINGO Q1 / FY 2026 \n \n \n \n \n \n \n 3",
+        "metadata": {
+          "schema_version": "chunk.v1",
+          "figure_id": "",
+          "page": 3,
+          "pdf_stem": "Q1FY26 Duolingo 3-31-26 Shareholder Letter vF",
+          "chunk_index": 0,
+          "type": "native",
+          "page_id": "q1fy26_duolingo_3_31_26_shareholder_letter_vf__p0003",
+          "pdf_name": "Q1FY26 Duolingo 3-31-26 Shareholder Letter vF.pdf"
+        }
+      },
+      {
+        "chunk_id": "q1fy26_duolingo_3_31_26_shareholder_letter_vf__p0009__native__002",
+        "distance": 0.22492265701293945,
+        "text": ",000 shares, through May 1, 2026. This represents more than 100% \nof our 2025 net dilution from equity awards. \nDUOLINGO Q1 / FY 2026",
+        "metadata": {
+          "type": "native",
+          "page": 9,
+          "page_id": "q1fy26_duolingo_3_31_26_shareholder_letter_vf__p0009",
+          "pdf_stem": "Q1FY26 Duolingo 3-31-26 Shareholder Letter vF",
+          "schema_version": "chunk.v1",
+          "pdf_name": "Q1FY26 Duolingo 3-31-26 Shareholder Letter vF.pdf",
+          "figure_id": "",
+          "chunk_index": 2
+        }
+      },
+      {
+        "chunk_id": "q1fy26_duolingo_3_31_26_shareholder_letter_vf__p0003__ocr__000",
+        "distance": 0.22601425647735596,
+        "text": "Q1 Highlights\nUser Metrics\nQ1 2025\nQ1 2026\n46.6M\n56.5M\nDaily Active Users\n21% YoY\n10.3M\n12.5M\nPaid Subscribers\nat period end\n21% YoY\nFinancial Metrics\nQ1 2025\nQ1 2026\n$230.7M\n$292.0M\nRevenue\n27% YoY\n$271.6M\n$308.5M\nTotal Bookings\n14% YoY\n$35.1M\n$43.5M\nNet Income\n15.2% margin\n14.9% margin\n$62.8M\n$83.4M\nAdjusted EBITDA\n27.2% margin\n28.6% marain\n$105.6M\n$150.8M\nNet Cash Provided by Operating Activities\n45.8% margin\n51.6% margin\n$103.0M\n$147.8M\nFree Cash Flow\n44.6% margin\n50.6% marqin\nDUOLINGO Q1 / FY 2026\n3",
+        "metadata": {
+          "type": "ocr",
+          "pdf_name": "Q1FY26 Duolingo 3-31-26 Shareholder Letter vF.pdf",
+          "schema_version": "chunk.v1",
+          "pdf_stem": "Q1FY26 Duolingo 3-31-26 Shareholder Letter vF",
+          "page": 3,
+          "page_id": "q1fy26_duolingo_3_31_26_shareholder_letter_vf__p0003",
+          "figure_id": "q1fy26_duolingo_3_31_26_shareholder_letter_vf__p0003__render",
+          "chunk_index": 0
+        }
+      },
+      {
+        "chunk_id": "q1fy26_duolingo_3_31_26_shareholder_letter_vf__p0004__native__000",
+        "distance": 0.2263714075088501,
+        "text": "Dear shareholders, \nIn Q1, we executed on the strategy we outlined in the last shareholder letter. It\u2019s still too early to see the impact \nin our metrics, but our results so far are in line with what we expected. \nAs a reminder, our medium-term goal is to reach 100 million DAUs in 2028. We believe that a larger user base \nwill make Duolingo a significantly more valuable company, so we are prioritizing teaching better and growing \nour audience. In this letter, we will share more about the work we are doing to improve the learning outcomes \nof our users. \nSpeaking practice\nSpeaking practice, historically the biggest gap for learners on Duolingo, is now a core part of the product. \nFor paid subscribers, Video Call continues to improve and remains one of our most impactful features. Over the",
+        "metadata": {
+          "chunk_index": 0,
+          "page": 4,
+          "figure_id": "",
+          "pdf_name": "Q1FY26 Duolingo 3-31-26 Shareholder Letter vF.pdf",
+          "type": "native",
+          "schema_version": "chunk.v1",
+          "page_id": "q1fy26_duolingo_3_31_26_shareholder_letter_vf__p0004",
+          "pdf_stem": "Q1FY26 Duolingo 3-31-26 Shareholder Letter vF"
+        }
+      }
+    ]
+  },
+  {
+    "query": "What was Capgemini revenue growth at constant exchange rates?",
+    "n_results": 5,
+    "hits": [
+      {
+        "chunk_id": "capgemini_2026_07_10_letter_to_shareholders_2026__p0004__native__006",
+        "distance": 0.13634216785430908,
+        "text": "olution by Business\nAt constant exchange rates\nAt constant exchange rates, Strategy & Transformation consulting services \n(8% of Group revenues) reported +2.4% growth in total revenues in 2025, \nreflecting contrasted trends across regions.\nApplications & Technology services (63% of Group revenues and Capgemini\u2019s \ncore business) reported a +4.6% increase in total revenues.\nFinally, total revenues in Operations & Engineering services (29% of Group \nrevenues) increased +4.9% with solid growth in Digital Business Process \nServices.\nCapgemini Posted a \nSolid Performance \nin 2025 \nBy Nive Bhagat \nChief Financial Officer\nFirst-Quarter 2026 Performance Confirms \nthe Strength of our Cloud and AI Strategy\n\u2022 Revenues of \u20ac5,943 million, up +7.0% at current exchange rates \nand +11.0% at constant",
+        "metadata": {
+          "pdf_stem": "Capgemini_-_2026-07-10_-_Letter_to_Shareholders_2026",
+          "page_id": "capgemini_2026_07_10_letter_to_shareholders_2026__p0004",
+          "pdf_name": "Capgemini_-_2026-07-10_-_Letter_to_Shareholders_2026.pdf",
+          "schema_version": "chunk.v1",
+          "type": "native",
+          "figure_id": "",
+          "page": 4,
+          "chunk_index": 6
+        }
+      },
+      {
+        "chunk_id": "capgemini_2026_07_10_letter_to_shareholders_2026__p0004__ocr__003",
+        "distance": 0.18491607904434204,
+        "text": "to provide the foundational capabilities required to scale Al.\n-0.7%. The good performance of the Public Sector and the growth in Energy\n& Utilities and Services sectors were offset by a weak Manufacturing sector.\nCapgemini reported revenues of \u20ac22,465 million in 2025, up +1.7% year-on-\nThe operating margin was 11.4%, down slightly from 12.0% a year earlier.\nyear. Excluding the -1.7% headwind from currency fluctuations, constant\ncurrency growth was +3.4%, above the top end of the outlook as upgraded\nFinally, revenues in the Asia-Pacific and Latin America region (9% of Group\nin October 2025. After a return to positive growth in Q2, the constant\nrevenues) were up +13.8% driven by Financial Services as well as the solid\ncurrency growth rate continued to improve to reach +10.6%",
+        "metadata": {
+          "figure_id": "capgemini_2026_07_10_letter_to_shareholders_2026__p0004__render",
+          "chunk_index": 3,
+          "schema_version": "chunk.v1",
+          "page": 4,
+          "type": "ocr",
+          "pdf_name": "Capgemini_-_2026-07-10_-_Letter_to_Shareholders_2026.pdf",
+          "pdf_stem": "Capgemini_-_2026-07-10_-_Letter_to_Shareholders_2026",
+          "page_id": "capgemini_2026_07_10_letter_to_shareholders_2026__p0004"
+        }
+      },
+      {
+        "chunk_id": "capgemini_2026_07_10_letter_to_shareholders_2026__p0004__native__001",
+        "distance": 0.19840097427368164,
+        "text": "towards the year \nend. Clients maintained a strong focus on efficiency, operational agility and \ncost optimization while accelerating their AI transformation roadmaps. This \nenvironment has fueled a sustained demand for Capgemini\u2019s Cloud, Data & AI \nservices notably to provide the foundational capabilities required to scale AI. \nCapgemini reported revenues of \u20ac22,465 million in 2025, up +1.7% year-on-\nyear. Excluding the -1.7% headwind from currency fluctuations, constant \ncurrency growth was +3.4%, above the top end of the outlook as upgraded \nin October 2025. After a return to positive growth in Q2, the constant \ncurrency growth rate continued to improve to reach +10.6% year-on-year \nin Q4, reflecting a further improvement in underlying performance and the \nsignificant contribution of",
+        "metadata": {
+          "chunk_index": 1,
+          "figure_id": "",
+          "page": 4,
+          "type": "native",
+          "schema_version": "chunk.v1",
+          "pdf_stem": "Capgemini_-_2026-07-10_-_Letter_to_Shareholders_2026",
+          "pdf_name": "Capgemini_-_2026-07-10_-_Letter_to_Shareholders_2026.pdf",
+          "page_id": "capgemini_2026_07_10_letter_to_shareholders_2026__p0004"
+        }
+      },
+      {
+        "chunk_id": "capgemini_2026_07_10_letter_to_shareholders_2026__p0004__ocr__000",
+        "distance": 0.25186288356781006,
+        "text": "Letter to Shareholders \u2014 July 2026\n2025 by the Numbers\nCapgemini Posted a\nBusiness Evolution by Region\nSolid Performance\nAt constant exchange rates\nin 2025\nIn 2025 and at constant exchange rates, revenues in North America (29% of\nBy Nive Bhagat\nGroup revenues) increased by +7.3% compared to 2024. This resulted from\nChief Financial Officer\ncontinued underlying traction throughout the year and the acquisition of\nwNS, which strengthens the Group in the region. The strong performance\nof Financial Services and, to a lesser extent in the TMT (Telecoms, Media &\nTechnology) and Manufacturing sectors, were the main growth drivers. The\noperating margin increased to 16.9% from 16.5% in 2024.\nThe United Kingdom and Ireland region (13% of Group revenues) posted\na +10.5% increase in revenues with",
+        "metadata": {
+          "page": 4,
+          "chunk_index": 0,
+          "figure_id": "capgemini_2026_07_10_letter_to_shareholders_2026__p0004__render",
+          "pdf_stem": "Capgemini_-_2026-07-10_-_Letter_to_Shareholders_2026",
+          "pdf_name": "Capgemini_-_2026-07-10_-_Letter_to_Shareholders_2026.pdf",
+          "type": "ocr",
+          "page_id": "capgemini_2026_07_10_letter_to_shareholders_2026__p0004",
+          "schema_version": "chunk.v1"
+        }
+      },
+      {
+        "chunk_id": "capgemini_2026_07_10_letter_to_shareholders_2026__p0001__native__000",
+        "distance": 0.2524610161781311,
+        "text": "Letter to Shareholders \u2013 July 2026\nAnnual General \nMeeting of \nShareholders \n58th\n2025: Gradual Acceleration of Growth\nDear Shareholders, \nAs economic and geopolitical uncertainty has become \nthe norm, Capgemini has managed to deliver on \nits financial commitments. Thanks to the gradual \nimprovement in our growth quarter after quarter, in all \nour regions, the Group exceeded its revenue growth \ntarget with a 3.4% increase at constant exchange rates. \nAs expected, it also maintained its operating margin and \norganic free cash flow generation, which stood at 13.3% \nof Group revenues and \u20ac1,949 million, respectively. These \nresults are reflected in a divided stable at \u20ac3.40 per share.\nThis brings me to the stock price, which, in our view, does \nnot reflect the strength of the company\u2019s",
+        "metadata": {
+          "page_id": "capgemini_2026_07_10_letter_to_shareholders_2026__p0001",
+          "chunk_index": 0,
+          "pdf_stem": "Capgemini_-_2026-07-10_-_Letter_to_Shareholders_2026",
+          "figure_id": "",
+          "type": "native",
+          "page": 1,
+          "pdf_name": "Capgemini_-_2026-07-10_-_Letter_to_Shareholders_2026.pdf",
+          "schema_version": "chunk.v1"
+        }
+      }
+    ]
+  },
+  {
+    "query": "What is Duolingo free cash flow in Q1 2026?",
+    "n_results": 5,
+    "hits": [
+      {
+        "chunk_id": "q1fy26_duolingo_3_31_26_shareholder_letter_vf__p0018__native__000",
+        "distance": 0.18917632102966309,
+        "text": "DUOLINGO, INC. AND SUBSIDIARIES\nUNAUDITED CONDENSED CONSOLIDATED STATEMENTS OF CASH FLOWS\nThree Months Ended March 31,\n(in thousands)\n2025\n2026\nCash flows from operating activities:\n Net income\n\n$35,135 \n$43,460 \nAdjustments to reconcile net income to net cash provided by \noperating activities:\nDeferred income taxes\n\n\u2014 \n9,496 \nDepreciation and amortization\n\n3,590 \n4,191 \nStock-based compensation expense\n\n31,018 \n34,647 \nAccretion on marketable securities, net\n\n(550) \n(321) \nChanges in assets and liabilities:\n\n36,438 \n59,298 \nNet cash provided by operating activities\n\n105,631 \n150,771 \nNet cash used for investing activities\n\n(10,549) \n(16,749) \nNet cash provided by (used for) financing activities\n\n3,123 \n(31,850) \nNet increase in cash, cash equivalents and restricted cash",
+        "metadata": {
+          "pdf_name": "Q1FY26 Duolingo 3-31-26 Shareholder Letter vF.pdf",
+          "page_id": "q1fy26_duolingo_3_31_26_shareholder_letter_vf__p0018",
+          "chunk_index": 0,
+          "schema_version": "chunk.v1",
+          "type": "native",
+          "figure_id": "",
+          "pdf_stem": "Q1FY26 Duolingo 3-31-26 Shareholder Letter vF",
+          "page": 18
+        }
+      },
+      {
+        "chunk_id": "q1fy26_duolingo_3_31_26_shareholder_letter_vf__p0023__native__002",
+        "distance": 0.1952507495880127,
+        "text": "$105,631 \n$150,771 \nLess: Capitalized software development costs and purchases of intangible \nassets\n\n(1,310) \n(2,853) \nLess: Purchases of property and equipment\n\n(1,309) \n(132) \nFree cash flow\n\n$103,012 \n$147,786 \nRevenues\n\n$230,743 \n$291,967 \nFree cash flow margin\n 44.6% \n 50.6% \n(1) In addition to stock-based compensation expense of $31.0 million and $34.6 million for the three months ended March 31, 2025 and \n2026, respectively, this includes costs incurred related to taxes paid on equity transactions.\n(2) Represents costs incurred related to the earn-out payments on acquisitions.\nDUOLINGO Q1 / FY 2026\n\n23",
+        "metadata": {
+          "schema_version": "chunk.v1",
+          "type": "native",
+          "pdf_stem": "Q1FY26 Duolingo 3-31-26 Shareholder Letter vF",
+          "chunk_index": 2,
+          "figure_id": "",
+          "pdf_name": "Q1FY26 Duolingo 3-31-26 Shareholder Letter vF.pdf",
+          "page": 23,
+          "page_id": "q1fy26_duolingo_3_31_26_shareholder_letter_vf__p0023"
+        }
+      },
+      {
+        "chunk_id": "q1fy26_duolingo_3_31_26_shareholder_letter_vf__p0018__ocr__000",
+        "distance": 0.2009875774383545,
+        "text": "DUOLINGO, INC. AND SUBSIDIARIES\nUNAUDITED CONDENSED CONSOLIDATED STATEMENTS OF CASH FLOWS\nThree Months Ended March 31,\n(in thousands)\n2025\n2026\nCash flows from operating activities:\nNet income\n$35,135\n$43,460\nAdjustments to reconcile net income to net cash provided by\noperating activities:\nDeferred income taxes\n9,496\nDepreciation and amortization\n3,590\n4,191\nStock-based compensation expense\n31,018\n34,647\nAccretion on marketable securities, net\n(550)\n(321)\nChanges in assets and liabilities:\n36,438\n59,298\nNet cash provided by operating activities\n105,631\n150,771\nNet cash used for investing activities\n(10,549)\n(16,749)\nNet cash provided by (used for) financing activities\n3,123\n(31,850)\nNet increase in cash, cash equivalents and restricted cash\n98,205\n102,172\nCash, cash equivalents and",
+        "metadata": {
+          "type": "ocr",
+          "pdf_name": "Q1FY26 Duolingo 3-31-26 Shareholder Letter vF.pdf",
+          "chunk_index": 0,
+          "page": 18,
+          "figure_id": "q1fy26_duolingo_3_31_26_shareholder_letter_vf__p0018__render",
+          "page_id": "q1fy26_duolingo_3_31_26_shareholder_letter_vf__p0018",
+          "schema_version": "chunk.v1",
+          "pdf_stem": "Q1FY26 Duolingo 3-31-26 Shareholder Letter vF"
+        }
+      },
+      {
+        "chunk_id": "q1fy26_duolingo_3_31_26_shareholder_letter_vf__p0018__native__001",
+        "distance": 0.2014772891998291,
+        "text": "98,205 \n102,172 \nCash, cash equivalents and restricted cash - Beginning of period\n\n788,526 \n1,039,124 \nCash, cash equivalents and restricted cash - End of period\n\n$886,731 \n$1,141,296 \nDUOLINGO Q1 / FY 2026\n\n18",
+        "metadata": {
+          "chunk_index": 1,
+          "schema_version": "chunk.v1",
+          "pdf_stem": "Q1FY26 Duolingo 3-31-26 Shareholder Letter vF",
+          "pdf_name": "Q1FY26 Duolingo 3-31-26 Shareholder Letter vF.pdf",
+          "page_id": "q1fy26_duolingo_3_31_26_shareholder_letter_vf__p0018",
+          "page": 18,
+          "figure_id": "",
+          "type": "native"
+        }
+      },
+      {
+        "chunk_id": "q1fy26_duolingo_3_31_26_shareholder_letter_vf__p0009__native__002",
+        "distance": 0.21137666702270508,
+        "text": ",000 shares, through May 1, 2026. This represents more than 100% \nof our 2025 net dilution from equity awards. \nDUOLINGO Q1 / FY 2026",
+        "metadata": {
+          "page_id": "q1fy26_duolingo_3_31_26_shareholder_letter_vf__p0009",
+          "chunk_index": 2,
+          "schema_version": "chunk.v1",
+          "pdf_stem": "Q1FY26 Duolingo 3-31-26 Shareholder Letter vF",
+          "figure_id": "",
+          "type": "native",
+          "pdf_name": "Q1FY26 Duolingo 3-31-26 Shareholder Letter vF.pdf",
+          "page": 9
+        }
+      }
+    ]
+  },
+  {
+    "query": "Who is Capgemini writing to in the July 2026 letter?",
+    "n_results": 5,
+    "hits": [
+      {
+        "chunk_id": "capgemini_2026_07_10_letter_to_shareholders_2026__p0002__native__000",
+        "distance": 0.26477086544036865,
+        "text": "Letter to Shareholders \u2013 July 2026\nSummary of the Annual General Meeting\nOn May 20, Capgemini convened its shareholders in Paris - exceptionally this \nyear at the Pavillon Vend\u00f4me - in the presence of its Board of Directors and \nsenior management. Shareholders who were unable to attend were also \nable to watch the Annual General Meeting live via the Group\u2019s website. The \nquorum reached 79.31%, and all 30 resolutions on the agenda were adopted. \nAs this Annual General Meeting marked the departure of Xavier Musca and \nFr\u00e9d\u00e9ric Oud\u00e9a from the Board of Directors, Paul Hermelin warmly thanked \nthem for their contributions to the work of the Board and its committees. \nFr\u00e9d\u00e9ric Oud\u00e9a did not seek reappointment for personal reasons, while Xavier \nMusca stepped down after completing 12 years on",
+        "metadata": {
+          "chunk_index": 0,
+          "pdf_stem": "Capgemini_-_2026-07-10_-_Letter_to_Shareholders_2026",
+          "figure_id": "",
+          "page_id": "capgemini_2026_07_10_letter_to_shareholders_2026__p0002",
+          "pdf_name": "Capgemini_-_2026-07-10_-_Letter_to_Shareholders_2026.pdf",
+          "schema_version": "chunk.v1",
+          "page": 2,
+          "type": "native"
+        }
+      },
+      {
+        "chunk_id": "capgemini_2026_07_10_letter_to_shareholders_2026__p0004__native__000",
+        "distance": 0.2745271921157837,
+        "text": "Letter to Shareholders \u2013 July 2026\nApplications & Technology\nOperations & Engineering\nStrategy & Transformation\nBreakdown of Revenues \nby Business\nNorth America\nRest of Europe\nFrance\nUnited Kingdom and Ireland\nAsia Paci\ufb01c and Latin America\nBreakdown of Revenues \nby Region\n9%\n30%\n29%\n13%\n19%\n29%\n8%\n63%\n2025 by the Numbers\nCapgemini delivered a solid performance in 2025 with a tangible acceleration \nin growth throughout the year and a resilient operating margin. The Group \nbenefited from the targeted initiatives implemented over the past year to \nmake it more agile with a stronger emphasis on growth, and from a demand \nenvironment that proved slightly better than expected towards the year \nend. Clients maintained a strong focus on efficiency, operational agility and \ncost optimization while",
+        "metadata": {
+          "pdf_name": "Capgemini_-_2026-07-10_-_Letter_to_Shareholders_2026.pdf",
+          "page_id": "capgemini_2026_07_10_letter_to_shareholders_2026__p0004",
+          "page": 4,
+          "type": "native",
+          "pdf_stem": "Capgemini_-_2026-07-10_-_Letter_to_Shareholders_2026",
+          "chunk_index": 0,
+          "figure_id": "",
+          "schema_version": "chunk.v1"
+        }
+      },
+      {
+        "chunk_id": "capgemini_2026_07_10_letter_to_shareholders_2026__p0006__native__000",
+        "distance": 0.2934311628341675,
+        "text": "Letter to Shareholders \u2013 July 2026\nShareholder Notebook\nCapgemini Listens to Its Individual Shareholders\nIn addition to the Annual General Meeting held in Paris, Capgemini regularly meets \nwith its individual shareholders at information sessions organized in Paris or in major \nregional cities, or through virtual or hybrid presentations to reach a wider audience. \nThese events allow the Group to present and discuss its strategy, results, and outlook.\nDividend for Fiscal Year 2025\nThe Group has a long-standing dividend policy that strikes a balance between the \ninvestments necessary for its growth and the distribution of profits to shareholders. \nThis payout ratio is approximately 35%. At the Annual General Meeting held on May \n20, 2026, a proposal was made and approved to distribute a",
+        "metadata": {
+          "figure_id": "",
+          "page": 6,
+          "schema_version": "chunk.v1",
+          "type": "native",
+          "pdf_name": "Capgemini_-_2026-07-10_-_Letter_to_Shareholders_2026.pdf",
+          "pdf_stem": "Capgemini_-_2026-07-10_-_Letter_to_Shareholders_2026",
+          "chunk_index": 0,
+          "page_id": "capgemini_2026_07_10_letter_to_shareholders_2026__p0006"
+        }
+      },
+      {
+        "chunk_id": "capgemini_2026_07_10_letter_to_shareholders_2026__p0006__native__002",
+        "distance": 0.2944936752319336,
+        "text": "esults \nOctober 30, 2026: Q3 2026 Revenues\nFebruary 16, 2027: Full-Year 2026 Results\nMay 20, 2027: Shareholders\u2019 General Meeting\nStock Price Performance\nIn \u20ac, compared to the CAC 40 index, from December 31, 2024, to June 30, 2026\nCapgemini SE\u2019s \nShareholding Structure\nas of the end of 2025 (based on a shareholder \nidentification study)\nDividend paid for \nthe fiscal year 2025\nAnnual Integrated Report 2025\nhttps://investors.capgemini.com/en/\nPer Share\n\u20ac3.40\nShareholder Contact\nShareholder relations:\n11 rue de Tilsitt - 75017 Paris (France)\nactionnaires@capgemini.com\nToll-Free Number: 0 800 20 30 40 \n(From a French landline only)\n210\n190\n170\n150\n130\n110\n90\n70\n50\n31/12/24\n31/03/25\n30/06/25\n30/09/25\n31/12/25\n31/03/26\n30/06/26\nCAPGEMINI SE: -44.4%\nCAC 40: +13.9%\nInternational Institutional",
+        "metadata": {
+          "pdf_name": "Capgemini_-_2026-07-10_-_Letter_to_Shareholders_2026.pdf",
+          "schema_version": "chunk.v1",
+          "page_id": "capgemini_2026_07_10_letter_to_shareholders_2026__p0006",
+          "chunk_index": 2,
+          "type": "native",
+          "page": 6,
+          "pdf_stem": "Capgemini_-_2026-07-10_-_Letter_to_Shareholders_2026",
+          "figure_id": ""
+        }
+      },
+      {
+        "chunk_id": "capgemini_2026_07_10_letter_to_shareholders_2026__p0001__native__000",
+        "distance": 0.29708534479141235,
+        "text": "Letter to Shareholders \u2013 July 2026\nAnnual General \nMeeting of \nShareholders \n58th\n2025: Gradual Acceleration of Growth\nDear Shareholders, \nAs economic and geopolitical uncertainty has become \nthe norm, Capgemini has managed to deliver on \nits financial commitments. Thanks to the gradual \nimprovement in our growth quarter after quarter, in all \nour regions, the Group exceeded its revenue growth \ntarget with a 3.4% increase at constant exchange rates. \nAs expected, it also maintained its operating margin and \norganic free cash flow generation, which stood at 13.3% \nof Group revenues and \u20ac1,949 million, respectively. These \nresults are reflected in a divided stable at \u20ac3.40 per share.\nThis brings me to the stock price, which, in our view, does \nnot reflect the strength of the company\u2019s",
+        "metadata": {
+          "pdf_name": "Capgemini_-_2026-07-10_-_Letter_to_Shareholders_2026.pdf",
+          "chunk_index": 0,
+          "page_id": "capgemini_2026_07_10_letter_to_shareholders_2026__p0001",
+          "schema_version": "chunk.v1",
+          "page": 1,
+          "type": "native",
+          "figure_id": "",
+          "pdf_stem": "Capgemini_-_2026-07-10_-_Letter_to_Shareholders_2026"
+        }
+      }
+    ]
+  }
+]

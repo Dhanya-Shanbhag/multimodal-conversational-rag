@@ -1,0 +1,418 @@
+[
+  {
+    "query": "What was Duolingo daily active users in Q1 2026?",
+    "vector_top": [
+      {
+        "rank": 1,
+        "chunk_id": "q1fy26_duolingo_3_31_26_shareholder_letter_vf__p0013__native__002",
+        "distance": 0.1946912407875061,
+        "pdf_name": "Q1FY26 Duolingo 3-31-26 Shareholder Letter vF.pdf",
+        "page": 13,
+        "type": "native",
+        "text_preview": "of virtual goods (\"IAPs\"). We believe bookings provide an indication of trends in our operating results,  | including cash flows, that are not necessarily reflect"
+      },
+      {
+        "rank": 2,
+        "chunk_id": "q1fy26_duolingo_3_31_26_shareholder_letter_vf__p0003__native__000",
+        "distance": 0.21679192781448364,
+        "pdf_name": "Q1FY26 Duolingo 3-31-26 Shareholder Letter vF.pdf",
+        "page": 3,
+        "type": "native",
+        "text_preview": "Q1 Highlights | User Metrics | Q1 2025 | Q1 2026 | Daily Active Users | 46.6M | 56.5M | 21% YoY | Paid Subscribers | 10.3M | 12.5M | at period end | 21% YoY | Financial Metrics | Q1 2025 | Q"
+      },
+      {
+        "rank": 3,
+        "chunk_id": "q1fy26_duolingo_3_31_26_shareholder_letter_vf__p0009__native__002",
+        "distance": 0.22492265701293945,
+        "pdf_name": "Q1FY26 Duolingo 3-31-26 Shareholder Letter vF.pdf",
+        "page": 9,
+        "type": "native",
+        "text_preview": ",000 shares, through May 1, 2026. This represents more than 100%  | of our 2025 net dilution from equity awards.  | DUOLINGO Q1 / FY 2026"
+      },
+      {
+        "rank": 4,
+        "chunk_id": "q1fy26_duolingo_3_31_26_shareholder_letter_vf__p0003__ocr__000",
+        "distance": 0.22601425647735596,
+        "pdf_name": "Q1FY26 Duolingo 3-31-26 Shareholder Letter vF.pdf",
+        "page": 3,
+        "type": "ocr",
+        "text_preview": "Q1 Highlights | User Metrics | Q1 2025 | Q1 2026 | 46.6M | 56.5M | Daily Active Users | 21% YoY | 10.3M | 12.5M | Paid Subscribers | at period end | 21% YoY | Financial Metrics | Q1 2025 | Q"
+      },
+      {
+        "rank": 5,
+        "chunk_id": "q1fy26_duolingo_3_31_26_shareholder_letter_vf__p0004__native__000",
+        "distance": 0.2263714075088501,
+        "pdf_name": "Q1FY26 Duolingo 3-31-26 Shareholder Letter vF.pdf",
+        "page": 4,
+        "type": "native",
+        "text_preview": "Dear shareholders,  | In Q1, we executed on the strategy we outlined in the last shareholder letter. It\u2019s still too early to see the impact  | in our metrics, but o"
+      }
+    ],
+    "rerank_top": [
+      {
+        "rank": 1,
+        "chunk_id": "q1fy26_duolingo_3_31_26_shareholder_letter_vf__p0003__native__000",
+        "vector_distance": 0.21679192781448364,
+        "rerank_score": 5.758017539978027,
+        "pdf_name": "Q1FY26 Duolingo 3-31-26 Shareholder Letter vF.pdf",
+        "page": 3,
+        "type": "native",
+        "text_preview": "Q1 Highlights | User Metrics | Q1 2025 | Q1 2026 | Daily Active Users | 46.6M | 56.5M | 21% YoY | Paid Subscribers | 10.3M | 12.5M | at period end | 21% YoY | Financial Metrics | Q1 2025 | Q"
+      },
+      {
+        "rank": 2,
+        "chunk_id": "q1fy26_duolingo_3_31_26_shareholder_letter_vf__p0013__native__000",
+        "vector_distance": 0.22651076316833496,
+        "rerank_score": 5.63758659362793,
+        "pdf_name": "Q1FY26 Duolingo 3-31-26 Shareholder Letter vF.pdf",
+        "page": 13,
+        "type": "native",
+        "text_preview": "Definitions | Daily Active Users (DAUs). DAUs are defined as unique users who engage with our Duolingo App or the learning  | section of our website each calendar d"
+      },
+      {
+        "rank": 3,
+        "chunk_id": "q1fy26_duolingo_3_31_26_shareholder_letter_vf__p0003__ocr__000",
+        "vector_distance": 0.22601425647735596,
+        "rerank_score": 5.636422157287598,
+        "pdf_name": "Q1FY26 Duolingo 3-31-26 Shareholder Letter vF.pdf",
+        "page": 3,
+        "type": "ocr",
+        "text_preview": "Q1 Highlights | User Metrics | Q1 2025 | Q1 2026 | 46.6M | 56.5M | Daily Active Users | 21% YoY | 10.3M | 12.5M | Paid Subscribers | at period end | 21% YoY | Financial Metrics | Q1 2025 | Q"
+      },
+      {
+        "rank": 4,
+        "chunk_id": "q1fy26_duolingo_3_31_26_shareholder_letter_vf__p0004__native__000",
+        "vector_distance": 0.2263714075088501,
+        "rerank_score": 4.106283187866211,
+        "pdf_name": "Q1FY26 Duolingo 3-31-26 Shareholder Letter vF.pdf",
+        "page": 4,
+        "type": "native",
+        "text_preview": "Dear shareholders,  | In Q1, we executed on the strategy we outlined in the last shareholder letter. It\u2019s still too early to see the impact  | in our metrics, but o"
+      },
+      {
+        "rank": 5,
+        "chunk_id": "q1fy26_duolingo_3_31_26_shareholder_letter_vf__p0008__native__001",
+        "vector_distance": 0.27730119228363037,
+        "rerank_score": 3.131047010421753,
+        "pdf_name": "Q1FY26 Duolingo 3-31-26 Shareholder Letter vF.pdf",
+        "page": 8,
+        "type": "native",
+        "text_preview": "aluate user engagement using DAUs, with MAUs as a supplementary metric. MAUs were 130.2 million and 137.8  | million as of March 31, 2025 and 2026, respectively. | "
+      }
+    ],
+    "candidate_k": 30,
+    "final_k": 5
+  },
+  {
+    "query": "What was Capgemini revenue growth at constant exchange rates?",
+    "vector_top": [
+      {
+        "rank": 1,
+        "chunk_id": "capgemini_2026_07_10_letter_to_shareholders_2026__p0004__native__006",
+        "distance": 0.13634216785430908,
+        "pdf_name": "Capgemini_-_2026-07-10_-_Letter_to_Shareholders_2026.pdf",
+        "page": 4,
+        "type": "native",
+        "text_preview": "olution by Business | At constant exchange rates | At constant exchange rates, Strategy & Transformation consulting services  | (8% of Group revenues) reported +2.4% "
+      },
+      {
+        "rank": 2,
+        "chunk_id": "capgemini_2026_07_10_letter_to_shareholders_2026__p0004__ocr__003",
+        "distance": 0.18491607904434204,
+        "pdf_name": "Capgemini_-_2026-07-10_-_Letter_to_Shareholders_2026.pdf",
+        "page": 4,
+        "type": "ocr",
+        "text_preview": "to provide the foundational capabilities required to scale Al. | -0.7%. The good performance of the Public Sector and the growth in Energy | & Utilities and Service"
+      },
+      {
+        "rank": 3,
+        "chunk_id": "capgemini_2026_07_10_letter_to_shareholders_2026__p0004__native__001",
+        "distance": 0.19840097427368164,
+        "pdf_name": "Capgemini_-_2026-07-10_-_Letter_to_Shareholders_2026.pdf",
+        "page": 4,
+        "type": "native",
+        "text_preview": "towards the year  | end. Clients maintained a strong focus on efficiency, operational agility and  | cost optimization while accelerating their AI transformation ro"
+      },
+      {
+        "rank": 4,
+        "chunk_id": "capgemini_2026_07_10_letter_to_shareholders_2026__p0004__ocr__000",
+        "distance": 0.25186288356781006,
+        "pdf_name": "Capgemini_-_2026-07-10_-_Letter_to_Shareholders_2026.pdf",
+        "page": 4,
+        "type": "ocr",
+        "text_preview": "Letter to Shareholders \u2014 July 2026 | 2025 by the Numbers | Capgemini Posted a | Business Evolution by Region | Solid Performance | At constant exchange rates | in 2025 | In 2"
+      },
+      {
+        "rank": 5,
+        "chunk_id": "capgemini_2026_07_10_letter_to_shareholders_2026__p0001__native__000",
+        "distance": 0.2524610161781311,
+        "pdf_name": "Capgemini_-_2026-07-10_-_Letter_to_Shareholders_2026.pdf",
+        "page": 1,
+        "type": "native",
+        "text_preview": "Letter to Shareholders \u2013 July 2026 | Annual General  | Meeting of  | Shareholders  | 58th | 2025: Gradual Acceleration of Growth | Dear Shareholders,  | As economic and geopo"
+      }
+    ],
+    "rerank_top": [
+      {
+        "rank": 1,
+        "chunk_id": "capgemini_2026_07_10_letter_to_shareholders_2026__p0004__native__006",
+        "vector_distance": 0.13634216785430908,
+        "rerank_score": 7.449089527130127,
+        "pdf_name": "Capgemini_-_2026-07-10_-_Letter_to_Shareholders_2026.pdf",
+        "page": 4,
+        "type": "native",
+        "text_preview": "olution by Business | At constant exchange rates | At constant exchange rates, Strategy & Transformation consulting services  | (8% of Group revenues) reported +2.4% "
+      },
+      {
+        "rank": 2,
+        "chunk_id": "capgemini_2026_07_10_letter_to_shareholders_2026__p0004__ocr__000",
+        "vector_distance": 0.25186288356781006,
+        "rerank_score": 6.660117149353027,
+        "pdf_name": "Capgemini_-_2026-07-10_-_Letter_to_Shareholders_2026.pdf",
+        "page": 4,
+        "type": "ocr",
+        "text_preview": "Letter to Shareholders \u2014 July 2026 | 2025 by the Numbers | Capgemini Posted a | Business Evolution by Region | Solid Performance | At constant exchange rates | in 2025 | In 2"
+      },
+      {
+        "rank": 3,
+        "chunk_id": "capgemini_2026_07_10_letter_to_shareholders_2026__p0001__native__000",
+        "vector_distance": 0.2524610161781311,
+        "rerank_score": 6.455479145050049,
+        "pdf_name": "Capgemini_-_2026-07-10_-_Letter_to_Shareholders_2026.pdf",
+        "page": 1,
+        "type": "native",
+        "text_preview": "Letter to Shareholders \u2013 July 2026 | Annual General  | Meeting of  | Shareholders  | 58th | 2025: Gradual Acceleration of Growth | Dear Shareholders,  | As economic and geopo"
+      },
+      {
+        "rank": 4,
+        "chunk_id": "capgemini_2026_07_10_letter_to_shareholders_2026__p0004__ocr__003",
+        "vector_distance": 0.18491607904434204,
+        "rerank_score": 5.67913818359375,
+        "pdf_name": "Capgemini_-_2026-07-10_-_Letter_to_Shareholders_2026.pdf",
+        "page": 4,
+        "type": "ocr",
+        "text_preview": "to provide the foundational capabilities required to scale Al. | -0.7%. The good performance of the Public Sector and the growth in Energy | & Utilities and Service"
+      },
+      {
+        "rank": 5,
+        "chunk_id": "capgemini_2026_07_10_letter_to_shareholders_2026__p0004__native__001",
+        "vector_distance": 0.19840097427368164,
+        "rerank_score": 5.558084011077881,
+        "pdf_name": "Capgemini_-_2026-07-10_-_Letter_to_Shareholders_2026.pdf",
+        "page": 4,
+        "type": "native",
+        "text_preview": "towards the year  | end. Clients maintained a strong focus on efficiency, operational agility and  | cost optimization while accelerating their AI transformation ro"
+      }
+    ],
+    "candidate_k": 30,
+    "final_k": 5
+  },
+  {
+    "query": "What is Duolingo free cash flow in Q1 2026?",
+    "vector_top": [
+      {
+        "rank": 1,
+        "chunk_id": "q1fy26_duolingo_3_31_26_shareholder_letter_vf__p0018__native__000",
+        "distance": 0.18917632102966309,
+        "pdf_name": "Q1FY26 Duolingo 3-31-26 Shareholder Letter vF.pdf",
+        "page": 18,
+        "type": "native",
+        "text_preview": "DUOLINGO, INC. AND SUBSIDIARIES | UNAUDITED CONDENSED CONSOLIDATED STATEMENTS OF CASH FLOWS | Three Months Ended March 31, | (in thousands) | 2025 | 2026 | Cash flows from "
+      },
+      {
+        "rank": 2,
+        "chunk_id": "q1fy26_duolingo_3_31_26_shareholder_letter_vf__p0023__native__002",
+        "distance": 0.1952507495880127,
+        "pdf_name": "Q1FY26 Duolingo 3-31-26 Shareholder Letter vF.pdf",
+        "page": 23,
+        "type": "native",
+        "text_preview": "$105,631  | $150,771  | Less: Capitalized software development costs and purchases of intangible  | assets |  | (1,310)  | (2,853)  | Less: Purchases of property and equipmen"
+      },
+      {
+        "rank": 3,
+        "chunk_id": "q1fy26_duolingo_3_31_26_shareholder_letter_vf__p0018__ocr__000",
+        "distance": 0.2009875774383545,
+        "pdf_name": "Q1FY26 Duolingo 3-31-26 Shareholder Letter vF.pdf",
+        "page": 18,
+        "type": "ocr",
+        "text_preview": "DUOLINGO, INC. AND SUBSIDIARIES | UNAUDITED CONDENSED CONSOLIDATED STATEMENTS OF CASH FLOWS | Three Months Ended March 31, | (in thousands) | 2025 | 2026 | Cash flows from "
+      },
+      {
+        "rank": 4,
+        "chunk_id": "q1fy26_duolingo_3_31_26_shareholder_letter_vf__p0018__native__001",
+        "distance": 0.2014772891998291,
+        "pdf_name": "Q1FY26 Duolingo 3-31-26 Shareholder Letter vF.pdf",
+        "page": 18,
+        "type": "native",
+        "text_preview": "98,205  | 102,172  | Cash, cash equivalents and restricted cash - Beginning of period |  | 788,526  | 1,039,124  | Cash, cash equivalents and restricted cash - End of perio"
+      },
+      {
+        "rank": 5,
+        "chunk_id": "q1fy26_duolingo_3_31_26_shareholder_letter_vf__p0009__native__002",
+        "distance": 0.21137666702270508,
+        "pdf_name": "Q1FY26 Duolingo 3-31-26 Shareholder Letter vF.pdf",
+        "page": 9,
+        "type": "native",
+        "text_preview": ",000 shares, through May 1, 2026. This represents more than 100%  | of our 2025 net dilution from equity awards.  | DUOLINGO Q1 / FY 2026"
+      }
+    ],
+    "rerank_top": [
+      {
+        "rank": 1,
+        "chunk_id": "q1fy26_duolingo_3_31_26_shareholder_letter_vf__p0018__ocr__000",
+        "vector_distance": 0.2009875774383545,
+        "rerank_score": 5.7734055519104,
+        "pdf_name": "Q1FY26 Duolingo 3-31-26 Shareholder Letter vF.pdf",
+        "page": 18,
+        "type": "ocr",
+        "text_preview": "DUOLINGO, INC. AND SUBSIDIARIES | UNAUDITED CONDENSED CONSOLIDATED STATEMENTS OF CASH FLOWS | Three Months Ended March 31, | (in thousands) | 2025 | 2026 | Cash flows from "
+      },
+      {
+        "rank": 2,
+        "chunk_id": "q1fy26_duolingo_3_31_26_shareholder_letter_vf__p0018__native__000",
+        "vector_distance": 0.18917632102966309,
+        "rerank_score": 5.713758945465088,
+        "pdf_name": "Q1FY26 Duolingo 3-31-26 Shareholder Letter vF.pdf",
+        "page": 18,
+        "type": "native",
+        "text_preview": "DUOLINGO, INC. AND SUBSIDIARIES | UNAUDITED CONDENSED CONSOLIDATED STATEMENTS OF CASH FLOWS | Three Months Ended March 31, | (in thousands) | 2025 | 2026 | Cash flows from "
+      },
+      {
+        "rank": 3,
+        "chunk_id": "q1fy26_duolingo_3_31_26_shareholder_letter_vf__p0023__native__002",
+        "vector_distance": 0.1952507495880127,
+        "rerank_score": 5.633078575134277,
+        "pdf_name": "Q1FY26 Duolingo 3-31-26 Shareholder Letter vF.pdf",
+        "page": 23,
+        "type": "native",
+        "text_preview": "$105,631  | $150,771  | Less: Capitalized software development costs and purchases of intangible  | assets |  | (1,310)  | (2,853)  | Less: Purchases of property and equipmen"
+      },
+      {
+        "rank": 4,
+        "chunk_id": "q1fy26_duolingo_3_31_26_shareholder_letter_vf__p0003__ocr__000",
+        "vector_distance": 0.240836501121521,
+        "rerank_score": 4.921508312225342,
+        "pdf_name": "Q1FY26 Duolingo 3-31-26 Shareholder Letter vF.pdf",
+        "page": 3,
+        "type": "ocr",
+        "text_preview": "Q1 Highlights | User Metrics | Q1 2025 | Q1 2026 | 46.6M | 56.5M | Daily Active Users | 21% YoY | 10.3M | 12.5M | Paid Subscribers | at period end | 21% YoY | Financial Metrics | Q1 2025 | Q"
+      },
+      {
+        "rank": 5,
+        "chunk_id": "q1fy26_duolingo_3_31_26_shareholder_letter_vf__p0018__native__001",
+        "vector_distance": 0.2014772891998291,
+        "rerank_score": 4.888134002685547,
+        "pdf_name": "Q1FY26 Duolingo 3-31-26 Shareholder Letter vF.pdf",
+        "page": 18,
+        "type": "native",
+        "text_preview": "98,205  | 102,172  | Cash, cash equivalents and restricted cash - Beginning of period |  | 788,526  | 1,039,124  | Cash, cash equivalents and restricted cash - End of perio"
+      }
+    ],
+    "candidate_k": 30,
+    "final_k": 5
+  },
+  {
+    "query": "Who is Capgemini writing to in the July 2026 letter?",
+    "vector_top": [
+      {
+        "rank": 1,
+        "chunk_id": "capgemini_2026_07_10_letter_to_shareholders_2026__p0002__native__000",
+        "distance": 0.26477086544036865,
+        "pdf_name": "Capgemini_-_2026-07-10_-_Letter_to_Shareholders_2026.pdf",
+        "page": 2,
+        "type": "native",
+        "text_preview": "Letter to Shareholders \u2013 July 2026 | Summary of the Annual General Meeting | On May 20, Capgemini convened its shareholders in Paris - exceptionally this  | year at t"
+      },
+      {
+        "rank": 2,
+        "chunk_id": "capgemini_2026_07_10_letter_to_shareholders_2026__p0004__native__000",
+        "distance": 0.2745271921157837,
+        "pdf_name": "Capgemini_-_2026-07-10_-_Letter_to_Shareholders_2026.pdf",
+        "page": 4,
+        "type": "native",
+        "text_preview": "Letter to Shareholders \u2013 July 2026 | Applications & Technology | Operations & Engineering | Strategy & Transformation | Breakdown of Revenues  | by Business | North America"
+      },
+      {
+        "rank": 3,
+        "chunk_id": "capgemini_2026_07_10_letter_to_shareholders_2026__p0006__native__000",
+        "distance": 0.2934311628341675,
+        "pdf_name": "Capgemini_-_2026-07-10_-_Letter_to_Shareholders_2026.pdf",
+        "page": 6,
+        "type": "native",
+        "text_preview": "Letter to Shareholders \u2013 July 2026 | Shareholder Notebook | Capgemini Listens to Its Individual Shareholders | In addition to the Annual General Meeting held in Paris"
+      },
+      {
+        "rank": 4,
+        "chunk_id": "capgemini_2026_07_10_letter_to_shareholders_2026__p0006__native__002",
+        "distance": 0.2944936752319336,
+        "pdf_name": "Capgemini_-_2026-07-10_-_Letter_to_Shareholders_2026.pdf",
+        "page": 6,
+        "type": "native",
+        "text_preview": "esults  | October 30, 2026: Q3 2026 Revenues | February 16, 2027: Full-Year 2026 Results | May 20, 2027: Shareholders\u2019 General Meeting | Stock Price Performance | In \u20ac, c"
+      },
+      {
+        "rank": 5,
+        "chunk_id": "capgemini_2026_07_10_letter_to_shareholders_2026__p0001__native__000",
+        "distance": 0.29708534479141235,
+        "pdf_name": "Capgemini_-_2026-07-10_-_Letter_to_Shareholders_2026.pdf",
+        "page": 1,
+        "type": "native",
+        "text_preview": "Letter to Shareholders \u2013 July 2026 | Annual General  | Meeting of  | Shareholders  | 58th | 2025: Gradual Acceleration of Growth | Dear Shareholders,  | As economic and geopo"
+      }
+    ],
+    "rerank_top": [
+      {
+        "rank": 1,
+        "chunk_id": "capgemini_2026_07_10_letter_to_shareholders_2026__p0002__native__000",
+        "vector_distance": 0.26477086544036865,
+        "rerank_score": 6.772382736206055,
+        "pdf_name": "Capgemini_-_2026-07-10_-_Letter_to_Shareholders_2026.pdf",
+        "page": 2,
+        "type": "native",
+        "text_preview": "Letter to Shareholders \u2013 July 2026 | Summary of the Annual General Meeting | On May 20, Capgemini convened its shareholders in Paris - exceptionally this  | year at t"
+      },
+      {
+        "rank": 2,
+        "chunk_id": "capgemini_2026_07_10_letter_to_shareholders_2026__p0006__native__000",
+        "vector_distance": 0.2934311628341675,
+        "rerank_score": 6.714765548706055,
+        "pdf_name": "Capgemini_-_2026-07-10_-_Letter_to_Shareholders_2026.pdf",
+        "page": 6,
+        "type": "native",
+        "text_preview": "Letter to Shareholders \u2013 July 2026 | Shareholder Notebook | Capgemini Listens to Its Individual Shareholders | In addition to the Annual General Meeting held in Paris"
+      },
+      {
+        "rank": 3,
+        "chunk_id": "capgemini_2026_07_10_letter_to_shareholders_2026__p0006__ocr__000",
+        "vector_distance": 0.2986098527908325,
+        "rerank_score": 6.630611419677734,
+        "pdf_name": "Capgemini_-_2026-07-10_-_Letter_to_Shareholders_2026.pdf",
+        "page": 6,
+        "type": "ocr",
+        "text_preview": "Letter to Shareholders July 2026 | i Shareholder Notebook | Capgemini Listens to Its Individual Shareholders | In addition to the Annual General Meeting held in Paris"
+      },
+      {
+        "rank": 4,
+        "chunk_id": "capgemini_2026_07_10_letter_to_shareholders_2026__p0005__native__000",
+        "vector_distance": 0.30959969758987427,
+        "rerank_score": 6.220535755157471,
+        "pdf_name": "Capgemini_-_2026-07-10_-_Letter_to_Shareholders_2026.pdf",
+        "page": 5,
+        "type": "native",
+        "text_preview": "Letter to Shareholders \u2013 July 2026 | Strategic Focus | Acquisition of WNS: Capgemini Becomes a Global  | Leader in \u201cIntelligent Operations\u2019\u2019 | Business processes form t"
+      },
+      {
+        "rank": 5,
+        "chunk_id": "capgemini_2026_07_10_letter_to_shareholders_2026__p0001__native__000",
+        "vector_distance": 0.29708534479141235,
+        "rerank_score": 5.894918441772461,
+        "pdf_name": "Capgemini_-_2026-07-10_-_Letter_to_Shareholders_2026.pdf",
+        "page": 1,
+        "type": "native",
+        "text_preview": "Letter to Shareholders \u2013 July 2026 | Annual General  | Meeting of  | Shareholders  | 58th | 2025: Gradual Acceleration of Growth | Dear Shareholders,  | As economic and geopo"
+      }
+    ],
+    "candidate_k": 30,
+    "final_k": 5
+  }
+]

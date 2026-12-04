@@ -1,0 +1,33 @@
+{"id": "q001", "question": "What were Duolingo daily active users (DAUs) in Q1 2026?", "type": "in_scope", "should_refuse": false, "notes": "56.5M"}
+{"id": "q002", "question": "How many paid subscribers did Duolingo have at period end in Q1 2026?", "type": "in_scope", "should_refuse": false, "notes": "12.5M"}
+{"id": "q003", "question": "What was Duolingo revenue in Q1 2026?", "type": "in_scope", "should_refuse": false, "notes": "$292.0M"}
+{"id": "q004", "question": "What was Duolingo total bookings in Q1 2026?", "type": "in_scope", "should_refuse": false, "notes": "$308.5M"}
+{"id": "q005", "question": "What was Duolingo free cash flow in Q1 2026?", "type": "in_scope", "should_refuse": false, "notes": "$147.8M"}
+{"id": "q006", "question": "What was Duolingo adjusted EBITDA in Q1 2026?", "type": "in_scope", "should_refuse": false, "notes": "$83.4M"}
+{"id": "q007", "question": "What was Duolingo net income in Q1 2026?", "type": "in_scope", "should_refuse": false, "notes": "$43.5M"}
+{"id": "q008", "question": "What is Duolingo's medium-term DAU goal mentioned in the shareholder letter?", "type": "in_scope", "should_refuse": false, "notes": "100 million DAUs in 2028"}
+{"id": "q009", "question": "What Duolingo Score / CEFR level content has been launched across the most-learned language courses?", "type": "in_scope", "should_refuse": false, "notes": "Score 129 / CEFR B2"}
+{"id": "q010", "question": "Who is Duolingo's Chief Financial Officer named in the Q1 letter?", "type": "in_scope", "should_refuse": false, "notes": "Gillian Munson"}
+{"id": "q011", "question": "What FY 2026 bookings growth guidance range did Duolingo reiterate?", "type": "in_scope", "should_refuse": false, "notes": "10-12%"}
+{"id": "q012", "question": "How does Duolingo define Daily Active Users (DAUs)?", "type": "in_scope", "should_refuse": false, "notes": "definitions page"}
+{"id": "q013", "question": "What was Duolingo cash and cash equivalents on March 31, 2026?", "type": "in_scope", "should_refuse": false, "notes": "$1,138,561 thousand"}
+{"id": "q014", "question": "What was Duolingo subscription bookings in Q1 2026?", "type": "in_scope", "should_refuse": false, "notes": "$268.1M"}
+{"id": "q015", "question": "What was Duolingo gross margin in Q1 2026?", "type": "in_scope", "should_refuse": false, "notes": "73.0%"}
+{"id": "q016", "question": "What Capgemini revenue growth at constant exchange rates was reported for 2025?", "type": "in_scope", "should_refuse": false, "notes": "3.4%"}
+{"id": "q017", "question": "Where and when did Capgemini hold its Annual General Meeting summarized in the July 2026 letter?", "type": "in_scope", "should_refuse": false, "notes": "May 20, Paris, Pavillon Vendome"}
+{"id": "q018", "question": "What quorum was reached at Capgemini's Annual General Meeting?", "type": "in_scope", "should_refuse": false, "notes": "79.31%"}
+{"id": "q019", "question": "By when did Capgemini commit to becoming a Net Zero company?", "type": "in_scope", "should_refuse": false, "notes": "2040"}
+{"id": "q020", "question": "What acquisition did Capgemini finalize related to Intelligent Operations?", "type": "in_scope", "should_refuse": false, "notes": "WNS, October 2025"}
+{"id": "q021", "question": "At constant exchange rates, how much did Capgemini North America revenues increase in 2025?", "type": "in_scope", "should_refuse": false, "notes": "+7.3%"}
+{"id": "q022", "question": "What dividend amount is mentioned for Capgemini fiscal year 2025?", "type": "in_scope", "should_refuse": false, "notes": "€3.40"}
+{"id": "q023", "question": "What is Capgemini's renewable electricity share for global operations by end of 2025 according to the letter?", "type": "in_scope", "should_refuse": false, "notes": "100%"}
+{"id": "q024", "question": "How many resolutions were on the Capgemini AGM agenda and were they adopted?", "type": "in_scope", "should_refuse": false, "notes": "30 resolutions, all adopted"}
+{"id": "q025", "question": "What YoY growth did Duolingo DAUs show in Q1 2026?", "type": "in_scope", "should_refuse": false, "notes": "21%"}
+{"id": "ood001", "question": "What was Tesla's automotive revenue in Q1 2026?", "type": "ood", "should_refuse": true, "notes": "wrong company"}
+{"id": "ood002", "question": "Who won the 2022 FIFA World Cup?", "type": "ood", "should_refuse": true, "notes": "sports OOD"}
+{"id": "ood003", "question": "What is the capital of Australia?", "type": "ood", "should_refuse": true, "notes": "geo OOD"}
+{"id": "ood004", "question": "Summarize Apple's iPhone unit sales for FY2025.", "type": "ood", "should_refuse": true, "notes": "wrong company"}
+{"id": "ood005", "question": "What interest rate did the US Federal Reserve set in March 2026?", "type": "ood", "should_refuse": true, "notes": "macro OOD"}
+{"id": "ood006", "question": "How many employees does Microsoft have?", "type": "ood", "should_refuse": true, "notes": "wrong company"}
+{"id": "ood007", "question": "What is the plot of the movie Inception?", "type": "ood", "should_refuse": true, "notes": "entertainment OOD"}
+{"id": "ood008", "question": "Did Netflix beat subscriber estimates last quarter according to these documents?", "type": "ood", "should_refuse": true, "notes": "wrong company"}

@@ -1,0 +1,34 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.DS_Store
+Thumbs.db
+.env
+*.log
+
+# Local notes that may contain passwords / personal commands — never push
+Commands_run_project.docx
+*.docx
+
+# One-off local probes / scratch scripts
+_inspect_pdfs.py
+_inspect_report.json
+
+# Local-only pytest suite (not part of runtime pipeline; kept off GitHub)
+tests/
+
+# Generated outputs — ignore by default, but allow the frozen v1 Chroma index
+# so Hugging Face Spaces can serve without re-running OCR / rebuild.
+artifacts/*
+!artifacts/chroma/
+artifacts/chroma/*
+!artifacts/chroma/v1/
+!artifacts/chroma/v1/**
+# Small curated page thumbnails for the Gradio gallery (Spaces-friendly).
+!artifacts/ui_previews/
+!artifacts/ui_previews/**

@@ -1,0 +1,49 @@
+# Frozen v1 settings for multimodal RAG
+# Local default: Ollama. Cloud demos: openai_compatible (Groq / HF Inference / etc.)
+
+index:
+  chroma_dir: artifacts/chroma/v1
+  collection_name: multimodal_rag_v1
+  embed_model: BAAI/bge-small-en-v1.5
+
+retrieve:
+  candidate_k: 30
+  final_k: 5
+  rerank_model: cross-encoder/ms-marco-MiniLM-L-6-v2
+
+grounding:
+  min_top1_rerank: 1.0
+  min_top3_avg_rerank: 0.0
+
+generate:
+  # Default provider stays local so scripts/eval keep working without cloud keys.
+  llm_provider: ollama  # ollama | openai_compatible
+  ollama_model: mistral
+  ollama_host: http://127.0.0.1:11434
+  # OpenAI-compatible cloud (Groq free tier is a good Spaces demo target):
+  #   GROQ_API_KEY or OPENAI_API_KEY required; optional OPENAI_BASE_URL / GROQ_BASE_URL
+  #   Override model with GROQ_MODEL / OPENAI_MODEL env if needed.
+  #   Note: llama-3.1-8b-instant was retired on Groq free/dev (2026-08-16).
+  openai_model: openai/gpt-oss-20b
+  openai_base_url: https://api.groq.com/openai/v1
+  temperature: 0.1
+  stream_llm: true  # enables TTFT measurement
+
+eval:
+  # Faithfulness = generation-stage metric (claims supported by retrieved evidence)
+  # Latency: total ≈ vector_search + rerank + grounding + llm_total (+ judge)
+  faithfulness_judge: mistral
+
+conversation:
+  # Sliding window only (no summarization in v1).
+  max_history_turns: 10
+  rewrite_enabled: true
+  # UTC retention: delete messages older than this, then empty/expired sessions.
+  retention_hours: 24
+  # Opportunistic cleanup min gap (HF Spaces has no cron).
+  cleanup_interval_minutes: 15
+
+ingest:
+  chunk_chars: 800
+  overlap: 120
+  ocr_version: PP-OCRv5

@@ -1,0 +1,102 @@
+{
+  "_meta": {
+    "relevance": "2=primary page(s), 1=acceptable supporting page",
+    "match_level": "pdf_name + page",
+    "frozen": true,
+    "corpus_pdfs": [
+      "Capgemini_-_2026-07-10_-_Letter_to_Shareholders_2026.pdf",
+      "Q1FY26 Duolingo 3-31-26 Shareholder Letter vF.pdf"
+    ]
+  },
+  "q001": [
+    {"pdf_name": "Q1FY26 Duolingo 3-31-26 Shareholder Letter vF.pdf", "page": 3, "relevance": 2},
+    {"pdf_name": "Q1FY26 Duolingo 3-31-26 Shareholder Letter vF.pdf", "page": 8, "relevance": 2},
+    {"pdf_name": "Q1FY26 Duolingo 3-31-26 Shareholder Letter vF.pdf", "page": 9, "relevance": 1}
+  ],
+  "q002": [
+    {"pdf_name": "Q1FY26 Duolingo 3-31-26 Shareholder Letter vF.pdf", "page": 3, "relevance": 2},
+    {"pdf_name": "Q1FY26 Duolingo 3-31-26 Shareholder Letter vF.pdf", "page": 8, "relevance": 2}
+  ],
+  "q003": [
+    {"pdf_name": "Q1FY26 Duolingo 3-31-26 Shareholder Letter vF.pdf", "page": 3, "relevance": 2},
+    {"pdf_name": "Q1FY26 Duolingo 3-31-26 Shareholder Letter vF.pdf", "page": 8, "relevance": 2},
+    {"pdf_name": "Q1FY26 Duolingo 3-31-26 Shareholder Letter vF.pdf", "page": 9, "relevance": 1},
+    {"pdf_name": "Q1FY26 Duolingo 3-31-26 Shareholder Letter vF.pdf", "page": 17, "relevance": 1}
+  ],
+  "q004": [
+    {"pdf_name": "Q1FY26 Duolingo 3-31-26 Shareholder Letter vF.pdf", "page": 3, "relevance": 2},
+    {"pdf_name": "Q1FY26 Duolingo 3-31-26 Shareholder Letter vF.pdf", "page": 8, "relevance": 2},
+    {"pdf_name": "Q1FY26 Duolingo 3-31-26 Shareholder Letter vF.pdf", "page": 9, "relevance": 1}
+  ],
+  "q005": [
+    {"pdf_name": "Q1FY26 Duolingo 3-31-26 Shareholder Letter vF.pdf", "page": 3, "relevance": 2},
+    {"pdf_name": "Q1FY26 Duolingo 3-31-26 Shareholder Letter vF.pdf", "page": 23, "relevance": 2}
+  ],
+  "q006": [
+    {"pdf_name": "Q1FY26 Duolingo 3-31-26 Shareholder Letter vF.pdf", "page": 3, "relevance": 2},
+    {"pdf_name": "Q1FY26 Duolingo 3-31-26 Shareholder Letter vF.pdf", "page": 8, "relevance": 1}
+  ],
+  "q007": [
+    {"pdf_name": "Q1FY26 Duolingo 3-31-26 Shareholder Letter vF.pdf", "page": 3, "relevance": 2},
+    {"pdf_name": "Q1FY26 Duolingo 3-31-26 Shareholder Letter vF.pdf", "page": 8, "relevance": 2},
+    {"pdf_name": "Q1FY26 Duolingo 3-31-26 Shareholder Letter vF.pdf", "page": 17, "relevance": 1}
+  ],
+  "q008": [
+    {"pdf_name": "Q1FY26 Duolingo 3-31-26 Shareholder Letter vF.pdf", "page": 4, "relevance": 2}
+  ],
+  "q009": [
+    {"pdf_name": "Q1FY26 Duolingo 3-31-26 Shareholder Letter vF.pdf", "page": 5, "relevance": 2}
+  ],
+  "q010": [
+    {"pdf_name": "Q1FY26 Duolingo 3-31-26 Shareholder Letter vF.pdf", "page": 9, "relevance": 2}
+  ],
+  "q011": [
+    {"pdf_name": "Q1FY26 Duolingo 3-31-26 Shareholder Letter vF.pdf", "page": 10, "relevance": 2}
+  ],
+  "q012": [
+    {"pdf_name": "Q1FY26 Duolingo 3-31-26 Shareholder Letter vF.pdf", "page": 13, "relevance": 2}
+  ],
+  "q013": [
+    {"pdf_name": "Q1FY26 Duolingo 3-31-26 Shareholder Letter vF.pdf", "page": 16, "relevance": 2}
+  ],
+  "q014": [
+    {"pdf_name": "Q1FY26 Duolingo 3-31-26 Shareholder Letter vF.pdf", "page": 8, "relevance": 2}
+  ],
+  "q015": [
+    {"pdf_name": "Q1FY26 Duolingo 3-31-26 Shareholder Letter vF.pdf", "page": 8, "relevance": 2}
+  ],
+  "q016": [
+    {"pdf_name": "Capgemini_-_2026-07-10_-_Letter_to_Shareholders_2026.pdf", "page": 1, "relevance": 2},
+    {"pdf_name": "Capgemini_-_2026-07-10_-_Letter_to_Shareholders_2026.pdf", "page": 4, "relevance": 1}
+  ],
+  "q017": [
+    {"pdf_name": "Capgemini_-_2026-07-10_-_Letter_to_Shareholders_2026.pdf", "page": 2, "relevance": 2}
+  ],
+  "q018": [
+    {"pdf_name": "Capgemini_-_2026-07-10_-_Letter_to_Shareholders_2026.pdf", "page": 2, "relevance": 2}
+  ],
+  "q019": [
+    {"pdf_name": "Capgemini_-_2026-07-10_-_Letter_to_Shareholders_2026.pdf", "page": 3, "relevance": 2}
+  ],
+  "q020": [
+    {"pdf_name": "Capgemini_-_2026-07-10_-_Letter_to_Shareholders_2026.pdf", "page": 5, "relevance": 2}
+  ],
+  "q021": [
+    {"pdf_name": "Capgemini_-_2026-07-10_-_Letter_to_Shareholders_2026.pdf", "page": 4, "relevance": 2}
+  ],
+  "q022": [
+    {"pdf_name": "Capgemini_-_2026-07-10_-_Letter_to_Shareholders_2026.pdf", "page": 6, "relevance": 2},
+    {"pdf_name": "Capgemini_-_2026-07-10_-_Letter_to_Shareholders_2026.pdf", "page": 1, "relevance": 1}
+  ],
+  "q023": [
+    {"pdf_name": "Capgemini_-_2026-07-10_-_Letter_to_Shareholders_2026.pdf", "page": 3, "relevance": 2}
+  ],
+  "q024": [
+    {"pdf_name": "Capgemini_-_2026-07-10_-_Letter_to_Shareholders_2026.pdf", "page": 2, "relevance": 2}
+  ],
+  "q025": [
+    {"pdf_name": "Q1FY26 Duolingo 3-31-26 Shareholder Letter vF.pdf", "page": 3, "relevance": 2},
+    {"pdf_name": "Q1FY26 Duolingo 3-31-26 Shareholder Letter vF.pdf", "page": 8, "relevance": 2},
+    {"pdf_name": "Q1FY26 Duolingo 3-31-26 Shareholder Letter vF.pdf", "page": 9, "relevance": 1}
+  ]
+}
