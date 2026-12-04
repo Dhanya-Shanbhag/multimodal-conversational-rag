@@ -1,9 +1,7 @@
 # Multimodal RAG for Shareholder Letter PDFs
 
-**Live demo:** [Hugging Face Space](https://huggingface.co/spaces/YOUR_HF_USERNAME/YOUR_SPACE_NAME)  
-**Source code:** [GitHub repository](https://github.com/YOUR_GITHUB_USERNAME/multimodal-conversational-rag)
-
-> Replace the two links above after you create the GitHub repo and Hugging Face Space.
+**Live demo:** [Hugging Face Space](https://huggingface.co/spaces/YOUR_HF_USERNAME/YOUR_SPACE_NAME) *(link will be updated after Spaces deploy)*  
+**Source code:** [github.com/Dhanya-Shanbhag/multimodal-conversational-rag](https://github.com/Dhanya-Shanbhag/multimodal-conversational-rag)
 
 A **conversational multimodal RAG** system over shareholder PDFs that mix narrative text with figures and financial metrics tables (native text + chart OCR).
 
