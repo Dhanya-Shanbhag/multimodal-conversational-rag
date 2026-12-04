@@ -10,30 +10,30 @@ pinned: false
 license: mit
 ---
 
-# Multimodal RAG for Shareholder Letter PDFs
+# Multimodal Conversational RAG
 
-**Live demo:** [dhanyashanbhag00/shareholder-rag](https://huggingface.co/spaces/dhanyashanbhag00/shareholder-rag) · direct app: [dhanyashanbhag00-shareholder-rag.hf.space](https://dhanyashanbhag00-shareholder-rag.hf.space)  
+**Live demo:** [Open the Gradio app](https://dhanyashanbhag00-shareholder-rag.hf.space) *(best on desktop / laptop)*  
 **Source code:** [github.com/Dhanya-Shanbhag/multimodal-conversational-rag](https://github.com/Dhanya-Shanbhag/multimodal-conversational-rag)
 
-> **UI note:** The Gradio demo is designed for **desktop / laptop** browsers. Mobile works for basic asking, but layout and corpus browsing are not optimized for phones.
-
-A **conversational multimodal RAG** system over shareholder PDFs that mix narrative text with figures and financial metrics tables (native text + chart OCR).
+A **conversational multimodal RAG** system for document Q&A when answers live in mixed text, tables, and figures—not plain paragraphs alone.
 
 Built as a **data science portfolio project** to demonstrate end-to-end RAG engineering: multimodal ingest, retrieve→rerank→grounding/refusal, multi-turn query rewriting with Postgres sessions, dual local/cloud LLMs, evaluation, and a Gradio demo.
+
+**Example corpus in this repo:** Capgemini and Duolingo shareholder letters (PDFs with narrative + chart/table metrics). The pipeline is document-agnostic; those PDFs are the case study, not the only intended use.
 
 ---
 
 ## Problem
 
-Shareholder letters and earnings PDFs are not plain text. Important numbers often sit in:
+Many real documents (reports, filings, investor letters, product decks) are **multimodal**:
 
-- native extractable text,
-- **vector-drawn charts and tables** (no useful embedded image),
-- or raster figures that need OCR.
+- some facts are native extractable text,
+- others sit in **vector-drawn charts and tables** (little useful embedded image text),
+- others need OCR from rendered pages.
 
-A text-only pipeline under-indexes those pages. Calling a vision-language model on every user question is also too slow for a practical local demo.
+A text-only pipeline under-indexes those pages. Calling a vision-language model on every user question is also too slow and expensive for a practical demo.
 
-**Goal:** build a modular multimodal RAG stack that does heavy vision work **once at ingest**, then answers with citations from a small, high-quality context window—and prove it with metrics, not anecdotes.
+**Goal:** build a modular multimodal RAG stack that does heavy vision work **once at ingest**, then answers with citations from a small, high-quality context window—and prove it with metrics, not anecdotes. This repo applies that pattern to **shareholder PDFs** as a concrete, evaluable example.
 
 ---
 
@@ -169,38 +169,9 @@ Index lands in `artifacts/chroma/v1/`. For fair evaluation, rebuild into a new d
 
 Optional: `--ollama-model phi3:mini`, or `--llm-provider openai_compatible` with `GROQ_API_KEY` / `OPENAI_API_KEY` set.
 
-### Conversational UI (Gradio, multi-turn)
+### Conversational UI (Gradio)
 
-Requires PostgreSQL via `DATABASE_URL` (local Windows Postgres or hosted free tier for Spaces).
-
-```powershell
-# Create DB once in Postgres, then:
-$env:DATABASE_URL = "postgresql://USER:PASSWORD@localhost:5432/multimodal_rag"
-.\.venv\Scripts\python.exe scripts\init_conversation_db.py
-.\.venv\Scripts\python.exe app.py
-```
-
-Features: chat thread, **anonymous session UUID** (copy to resume after refresh/restart), optional Resume ID, corpus page gallery (desktop full preview + Close), Cloud vs Ollama, grounding refusals, top-5 chunks + latency. Follow-ups are **rewritten** before retrieval; history is never treated as a fact source. Message retention (default 24h UTC) is cleaned **opportunistically** (advisory lock — works on HF Spaces without cron). Groq quota → clear message + Local Ollama fallback when available. **Best viewed on desktop.**
-
-```powershell
-.\.venv\Scripts\python.exe -m pytest tests/ -v
-```
-
-### Deploy (e.g. Hugging Face Spaces)
-
-Live Space: [dhanyashanbhag00/shareholder-rag](https://huggingface.co/spaces/dhanyashanbhag00/shareholder-rag)
-
-Serve from the **pre-built** index—do not re-run OCR on the server:
-
-1. Ensure `artifacts/chroma/v1/` exists locally (from ingest → chunk → index).
-2. Upload / commit it with the app (other ingest artifacts stay ignored).
-3. Gradio Space with `app_file=app.py` (this account uses **ZeroGPU** hardware).
-4. Set Space secrets: `GROQ_API_KEY` (or `OPENAI_API_KEY`), and **`DATABASE_URL`** for hosted Postgres (Neon/Supabase/etc., SSL as required).
-5. Optional Space variable: `GRADIO_SSR_MODE=false` (avoids Node SSR issues).
-6. Embed/rerank run on **CPU** in the Space so ZeroGPU daily quota is not burned per question; answers use Groq.
-7. Cloud backend uses `configs/v1.yaml` (default Groq + `openai/gpt-oss-20b`). Override with `GROQ_MODEL` if needed.
-
-CLI `scripts/ask.py` stays **single-turn** and does not need Postgres. Spaces typically use Cloud API only (Ollama fallback needs a local Ollama host).
+Prefer the **[live demo](https://dhanyashanbhag00-shareholder-rag.hf.space)** (desktop). Locally: set `DATABASE_URL`, run `scripts/init_conversation_db.py`, then `app.py`. CLI `scripts/ask.py` stays single-turn and does not need Postgres.
 
 ### Evaluate
 
