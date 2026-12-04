@@ -1,6 +1,18 @@
+---
+title: Shareholder RAG
+emoji: 📄
+colorFrom: blue
+colorTo: gray
+sdk: gradio
+sdk_version: "6.32.0"
+app_file: app.py
+pinned: false
+license: mit
+---
+
 # Multimodal RAG for Shareholder Letter PDFs
 
-**Live demo:** [Hugging Face Space](https://huggingface.co/spaces/YOUR_HF_USERNAME/YOUR_SPACE_NAME) *(link will be updated after Spaces deploy)*  
+**Live demo:** [Hugging Face Space](https://huggingface.co/spaces/YOUR_HF_USERNAME/YOUR_SPACE_NAME) *(update after Spaces is live)*  
 **Source code:** [github.com/Dhanya-Shanbhag/multimodal-conversational-rag](https://github.com/Dhanya-Shanbhag/multimodal-conversational-rag)
 
 A **conversational multimodal RAG** system over shareholder PDFs that mix narrative text with figures and financial metrics tables (native text + chart OCR).
@@ -107,16 +119,22 @@ multimodal_rag/
 
 **Requirements:** Python 3.11, [Ollama](https://ollama.com), and a pulled generator model (`ollama pull mistral`).
 
-```powershell
+```bat
 cd multimodal_rag
 python -m venv .venv
 .\.venv\Scripts\activate
 pip install -r requirements.txt
 ```
 
+For local OCR / re-ingest only (not needed for the demo app):
+
+```bat
+pip install -r requirements-local.txt
+```
+
 Use the venv for all commands:
 
-```powershell
+```bat
 .\.venv\Scripts\python.exe scripts\<script>.py
 ```
 
