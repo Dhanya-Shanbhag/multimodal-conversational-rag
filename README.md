@@ -12,8 +12,10 @@ license: mit
 
 # Multimodal RAG for Shareholder Letter PDFs
 
-**Live demo:** [Hugging Face Space](https://huggingface.co/spaces/YOUR_HF_USERNAME/YOUR_SPACE_NAME) *(update after Spaces is live)*  
+**Live demo:** [dhanyashanbhag00/shareholder-rag](https://huggingface.co/spaces/dhanyashanbhag00/shareholder-rag) · direct app: [dhanyashanbhag00-shareholder-rag.hf.space](https://dhanyashanbhag00-shareholder-rag.hf.space)  
 **Source code:** [github.com/Dhanya-Shanbhag/multimodal-conversational-rag](https://github.com/Dhanya-Shanbhag/multimodal-conversational-rag)
+
+> **UI note:** The Gradio demo is designed for **desktop / laptop** browsers. Mobile works for basic asking, but layout and corpus browsing are not optimized for phones.
 
 A **conversational multimodal RAG** system over shareholder PDFs that mix narrative text with figures and financial metrics tables (native text + chart OCR).
 
@@ -178,7 +180,7 @@ $env:DATABASE_URL = "postgresql://USER:PASSWORD@localhost:5432/multimodal_rag"
 .\.venv\Scripts\python.exe app.py
 ```
 
-Features: chat thread, **anonymous session UUID** (copy to resume after refresh/restart), optional Resume ID, corpus page gallery, Cloud vs Ollama, grounding refusals, top-5 chunks + latency. Follow-ups are **rewritten** before retrieval; history is never treated as a fact source. Message retention (default 24h UTC) is cleaned **opportunistically** (advisory lock — works on HF Spaces without cron). Groq quota → clear message + Local Ollama fallback when available.
+Features: chat thread, **anonymous session UUID** (copy to resume after refresh/restart), optional Resume ID, corpus page gallery (desktop full preview + Close), Cloud vs Ollama, grounding refusals, top-5 chunks + latency. Follow-ups are **rewritten** before retrieval; history is never treated as a fact source. Message retention (default 24h UTC) is cleaned **opportunistically** (advisory lock — works on HF Spaces without cron). Groq quota → clear message + Local Ollama fallback when available. **Best viewed on desktop.**
 
 ```powershell
 .\.venv\Scripts\python.exe -m pytest tests/ -v
@@ -186,13 +188,17 @@ Features: chat thread, **anonymous session UUID** (copy to resume after refresh/
 
 ### Deploy (e.g. Hugging Face Spaces)
 
+Live Space: [dhanyashanbhag00/shareholder-rag](https://huggingface.co/spaces/dhanyashanbhag00/shareholder-rag)
+
 Serve from the **pre-built** index—do not re-run OCR on the server:
 
 1. Ensure `artifacts/chroma/v1/` exists locally (from ingest → chunk → index).
-2. Commit it (`.gitignore` allows `artifacts/chroma/v1/**`; other artifacts stay ignored).
-3. Create a Gradio Space with `app_file=app.py`.
+2. Upload / commit it with the app (other ingest artifacts stay ignored).
+3. Gradio Space with `app_file=app.py` (this account uses **ZeroGPU** hardware).
 4. Set Space secrets: `GROQ_API_KEY` (or `OPENAI_API_KEY`), and **`DATABASE_URL`** for hosted Postgres (Neon/Supabase/etc., SSL as required).
-5. Cloud backend uses `configs/v1.yaml` (default Groq + `openai/gpt-oss-20b`). Override with `GROQ_MODEL` if needed.
+5. Optional Space variable: `GRADIO_SSR_MODE=false` (avoids Node SSR issues).
+6. Embed/rerank run on **CPU** in the Space so ZeroGPU daily quota is not burned per question; answers use Groq.
+7. Cloud backend uses `configs/v1.yaml` (default Groq + `openai/gpt-oss-20b`). Override with `GROQ_MODEL` if needed.
 
 CLI `scripts/ask.py` stays **single-turn** and does not need Postgres. Spaces typically use Cloud API only (Ollama fallback needs a local Ollama host).
 

@@ -15,6 +15,22 @@ Hugging Face Spaces:
 """
 from __future__ import annotations
 
+# ZeroGPU Spaces: must import before any CUDA/torch stack.
+try:
+    import spaces
+except ImportError:  # local / non-Spaces
+    class _SpacesStub:  # noqa: D101
+        @staticmethod
+        def GPU(*_args, **_kwargs):
+            def _decorator(fn):
+                return fn
+
+            if _args and callable(_args[0]) and not _kwargs:
+                return _args[0]
+            return _decorator
+
+    spaces = _SpacesStub()  # type: ignore[assignment]
+
 import os
 import shutil
 import sys
@@ -26,6 +42,16 @@ from typing import Any
 import gradio as gr
 import yaml
 from sentence_transformers import CrossEncoder, SentenceTransformer
+
+
+def _torch_device() -> str:
+    """
+    Always CPU for embed/rerank.
+
+    On ZeroGPU, putting these on cuda + @spaces.GPU burns the tiny free daily
+    GPU quota (minutes). The models are small enough for CPU; answers use Groq.
+    """
+    return "cpu"
 
 ROOT = Path(__file__).resolve().parent
 if str(ROOT) not in sys.path:
@@ -338,9 +364,19 @@ class Pipeline:
                 f"Missing Chroma index at {chroma}. "
                 "For Spaces, commit/upload artifacts/chroma/v1."
             )
-        print(f"Loading embed + rerank models (index={chroma})...", flush=True)
-        self.embed_model = SentenceTransformer(ask_cfg.retrieve.index.embed_model)
-        self.reranker = CrossEncoder(ask_cfg.retrieve.rerank_model)
+        device = _torch_device()
+        print(
+            f"Loading embed + rerank models (index={chroma}, device={device})...",
+            flush=True,
+        )
+        self.embed_model = SentenceTransformer(
+            ask_cfg.retrieve.index.embed_model,
+            device=device,
+        )
+        self.reranker = CrossEncoder(
+            ask_cfg.retrieve.rerank_model,
+            device=device,
+        )
 
         # Conversational persistence (required for multi-turn UI).
         db_url = resolve_database_url()
@@ -508,6 +544,33 @@ class Pipeline:
             return CORPUS_PAGES[idx].suggested_question
         return ""
 
+    def open_corpus_preview(
+        self, evt: gr.SelectData
+    ) -> tuple[str, Any, Any, Any]:
+        """Fill starter question + show full-page preview (custom lightbox)."""
+        idx = int(evt.index) if evt is not None else -1
+        question = ""
+        image_path = None
+        if 0 <= idx < len(CORPUS_PAGES):
+            question = CORPUS_PAGES[idx].suggested_question
+        if 0 <= idx < len(self.gallery_items):
+            image_path = self.gallery_items[idx][0]
+        if not image_path:
+            return question, gr.update(), gr.update(), gr.update()
+        return (
+            question,
+            gr.update(visible=False),  # thumbnail strip
+            gr.update(visible=True),  # preview panel
+            gr.update(value=image_path),
+        )
+
+    def close_corpus_preview(self) -> tuple[Any, Any, Any]:
+        return (
+            gr.update(visible=True),
+            gr.update(visible=False),
+            gr.update(value=None),
+        )
+
 
 APP_CSS = """
 @import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Source+Sans+3:wght@400;500;600;700&display=swap');
@@ -572,20 +635,63 @@ footer { display: none !important; }
   line-height: 1.45 !important;
 }
 
-/* Main chat = white; side rail = light blue */
+/* Workspace: one left card + one right card, equal height, flush tops/bottoms */
+.sr-workspace {
+  align-items: stretch !important;
+  gap: 0.85rem !important;
+  margin: 0 !important;
+}
+.sr-main-col,
+.sr-side-col {
+  display: flex !important;
+  flex-direction: column !important;
+  align-self: stretch !important;
+  height: auto !important;
+  min-height: 100% !important;
+}
+
+/* Main chat = white; side controls = one light-blue card */
 .sr-panel {
   background: var(--sr-card) !important;
   border: 1px solid var(--sr-line) !important;
   border-radius: 12px !important;
   padding: 0.85rem 0.95rem !important;
   box-shadow: 0 2px 10px rgba(27, 79, 114, 0.07) !important;
+  flex: 1 1 auto !important;
+  display: flex !important;
+  flex-direction: column !important;
+  box-sizing: border-box !important;
 }
-.sr-rail {
+.sr-side-panel {
   background: var(--sr-rail) !important;
   border: 1px solid #c5d7e8 !important;
   border-radius: 12px !important;
   padding: 0.85rem 0.95rem !important;
   box-shadow: 0 2px 8px rgba(27, 79, 114, 0.05) !important;
+  flex: 1 1 auto !important;
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 0.55rem !important;
+  box-sizing: border-box !important;
+  height: 100% !important;
+}
+.sr-side-divider {
+  height: 1px !important;
+  background: #c5d7e8 !important;
+  margin: 0.35rem 0 0.45rem 0 !important;
+  border: none !important;
+}
+.sr-side-section-grow {
+  flex: 1 1 auto !important;
+  display: flex !important;
+  flex-direction: column !important;
+}
+.sr-rail {
+  background: transparent !important;
+  border: none !important;
+  border-radius: 0 !important;
+  padding: 0 !important;
+  box-shadow: none !important;
 }
 .sr-rail-title {
   font-size: 0.78rem !important;
@@ -633,6 +739,7 @@ footer { display: none !important; }
   border-radius: 12px !important;
   padding: 0.9rem 1rem !important;
   box-shadow: 0 2px 10px rgba(27, 79, 114, 0.08) !important;
+  margin-top: 0.85rem !important;
 }
 .sr-section-label {
   font-family: "Fraunces", Georgia, serif !important;
@@ -646,6 +753,13 @@ footer { display: none !important; }
   font-size: 0.92rem !important;
   margin: 0 0 0.65rem 0 !important;
 }
+.sr-preview-panel {
+  margin-top: 0.35rem !important;
+}
+.sr-preview-panel img {
+  max-height: 70vh !important;
+  object-fit: contain !important;
+}
 
 .sr-panel label,
 .sr-panel .label-wrap span,
@@ -656,7 +770,7 @@ footer { display: none !important; }
   color: var(--sr-muted) !important;
 }
 
-/* Kill every Gradio gallery upload affordance (empty sources=[] is ignored by Gradio) */
+/* Hide upload only — keep preview / close / fullscreen controls visible */
 .sr-gallery [data-testid="upload-button"],
 .sr-gallery .upload-container,
 .sr-gallery .upload-box,
@@ -664,9 +778,7 @@ footer { display: none !important; }
 .sr-gallery button[aria-label*="Upload"],
 .sr-gallery button[aria-label*="upload"],
 .sr-gallery input[type="file"],
-.sr-gallery .icon-wrap,
-.sr-gallery .source-selection,
-.sr-gallery .wrap.center.full.svelte-12yo5b5 {
+.sr-gallery .source-selection {
   display: none !important;
   pointer-events: none !important;
 }
@@ -713,8 +825,8 @@ Ask follow-ups in the same session; facts always come from retrieved documents.
         session_id = gr.State("")
 
         # --- Primary workspace: conversation left, controls/evidence right ---
-        with gr.Row(equal_height=False):
-            with gr.Column(scale=7, min_width=420):
+        with gr.Row(equal_height=True, elem_classes=["sr-workspace"]):
+            with gr.Column(scale=7, min_width=420, elem_classes=["sr-main-col"]):
                 with gr.Column(elem_classes=["sr-panel"]):
                     chatbot = gr.Chatbot(
                         label="Conversation",
@@ -744,8 +856,9 @@ Ask follow-ups in the same session; facts always come from retrieved documents.
                         label="Try these (2 in-scope · 1 out-of-domain refusal)",
                     )
 
-            with gr.Column(scale=4, min_width=300):
-                with gr.Column(elem_classes=["sr-rail"]):
+            with gr.Column(scale=4, min_width=300, elem_classes=["sr-side-col"]):
+                # One side card (matches left chat card height/edges)
+                with gr.Column(elem_classes=["sr-side-panel"]):
                     gr.Markdown('<p class="sr-rail-title">Session</p>')
                     session_box = gr.Textbox(
                         label="Session ID",
@@ -766,9 +879,8 @@ Ask follow-ups in the same session; facts always come from retrieved documents.
                         elem_classes=["sr-status"],
                     )
 
-                gr.HTML("<div style='height:0.65rem'></div>")
+                    gr.HTML('<div class="sr-side-divider"></div>')
 
-                with gr.Column(elem_classes=["sr-rail"]):
                     gr.Markdown('<p class="sr-rail-title">Model</p>')
                     backend = gr.Dropdown(
                         label="LLM backend",
@@ -777,49 +889,75 @@ Ask follow-ups in the same session; facts always come from retrieved documents.
                         info="Cloud is fast for demos. Local Ollama is the offline path / quota fallback.",
                     )
 
-                gr.HTML("<div style='height:0.65rem'></div>")
+                    gr.HTML('<div class="sr-side-divider"></div>')
 
-                with gr.Column(elem_classes=["sr-rail"]):
-                    gr.Markdown('<p class="sr-rail-title">Last turn</p>')
-                    with gr.Accordion("Retrieved evidence", open=False):
-                        chunks_md = gr.Markdown(
-                            value="_Send a question to see top-5 chunks._"
-                        )
-                    with gr.Accordion("Latency breakdown", open=False):
-                        latency_md = gr.Markdown(
-                            value="_Stage timings appear after each answer._"
-                        )
+                    with gr.Column(elem_classes=["sr-side-section-grow"]):
+                        gr.Markdown('<p class="sr-rail-title">Last turn</p>')
+                        with gr.Accordion("Retrieved evidence", open=False):
+                            chunks_md = gr.Markdown(
+                                value="_Send a question to see top-5 chunks._"
+                            )
+                        with gr.Accordion("Latency breakdown", open=False):
+                            latency_md = gr.Markdown(
+                                value="_Stage timings appear after each answer._"
+                            )
 
-        # --- Corpus browse (secondary; discovery without competing with chat) ---
-        gr.HTML("<div style='height:1rem'></div>")
+        # --- Corpus browse (flush under the workspace; no spacer gap) ---
         with gr.Column(elem_classes=["sr-gallery-wrap"]):
             gr.Markdown(
                 """
 <p class="sr-section-label">Browse the corpus</p>
-<p class="sr-section-help">Click a page to fill a starter question, then edit and Send.</p>
+<p class="sr-section-help">Click a page to open a full preview. Use <b>Close preview</b> to return to the thumbnails (also fills a starter question).</p>
 """
             )
             if pipeline.gallery_items:
-                # interactive=False removes the upload UI. Gradio treats sources=[] as
-                # falsy and resets it to ["upload"], so we force sources empty after init.
-                gallery = gr.Gallery(
-                    value=pipeline.gallery_items,
-                    label="Sample pages from indexed PDFs",
-                    columns=5,
-                    rows=1,
-                    height=220,
-                    interactive=False,
-                    show_label=False,
-                    allow_preview=True,
-                    buttons=[],
-                    elem_classes=["sr-gallery"],
+                # Custom lightbox: Gradio Gallery's built-in X often fails to exit preview.
+                # allow_preview=False → click selects; we show our own full image + Close.
+                gallery_strip = gr.Column(visible=True)
+                with gallery_strip:
+                    gallery = gr.Gallery(
+                        value=pipeline.gallery_items,
+                        label="Sample pages from indexed PDFs",
+                        columns=5,
+                        rows=1,
+                        height=220,
+                        interactive=False,
+                        show_label=False,
+                        allow_preview=False,
+                        object_fit="contain",
+                        buttons=[],
+                        elem_classes=["sr-gallery"],
+                    )
+                    gallery.sources = []
+
+                preview_panel = gr.Column(visible=False, elem_classes=["sr-preview-panel"])
+                with preview_panel:
+                    close_preview_btn = gr.Button(
+                        "Close preview",
+                        elem_classes=["sr-ghost"],
+                    )
+                    preview_image = gr.Image(
+                        value=None,
+                        label="Page preview",
+                        show_label=False,
+                        interactive=False,
+                        height=640,
+                        buttons=["fullscreen"],
+                    )
+
+                gallery.select(
+                    fn=pipeline.open_corpus_preview,
+                    outputs=[msg, gallery_strip, preview_panel, preview_image],
                 )
-                gallery.sources = []
-                gallery.select(fn=pipeline.on_gallery_select, outputs=[msg])
+                close_preview_btn.click(
+                    fn=pipeline.close_corpus_preview,
+                    outputs=[gallery_strip, preview_panel, preview_image],
+                )
             else:
                 gr.Markdown("_No page previews available._")
 
         # --- Wiring (same behavior as legacy UI) ---
+        # No @spaces.GPU: embed/rerank stay on CPU so ZeroGPU daily quota is not consumed.
         def _send(message, history, sid, backend_val):
             hist, sid_out, chunks, latency, status, backend_upd = pipeline.chat(
                 message, history, sid, backend_val
